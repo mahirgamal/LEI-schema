@@ -96,9 +96,7 @@ We acknowledge that this work is supported by the Trakka project and TerraCipher
 
 # License
 
-This software is released under the PolyForm Noncommercial License 1.0.0.
-
-The software is made publicly available to support academic research, education, scientific reproducibility, and other permitted non-commercial activities.
+The LEI schema is made publicly available to support academic research, education, scientific reproducibility, and other permitted non-commercial activities.
 
 Commercial use outside the permissions granted by this license requires prior written permission from the copyright holder(s).
 
