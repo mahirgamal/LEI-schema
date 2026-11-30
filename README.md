@@ -106,7 +106,6 @@ For commercial licensing enquiries, please contact the corresponding author or c
 
 If you use this software in your research, please cite the associated publication.
 
-See the [LICENSE](LICENSE) file for the full licensing terms.
 
 # Contact
 If you have any questions, suggestions or need assistance, please don't hesitate to contact us at mhabib@csu.edu.au, akabir@csu.edu.au.
