@@ -95,7 +95,18 @@ We acknowledge that this work is supported by the Trakka project and TerraCipher
 
 
 # License
-This project is licensed under Apache License 2.0 - see the [LICENSE][lic] file for details.
+
+This software is released under the PolyForm Noncommercial License 1.0.0.
+
+The software is made publicly available to support academic research, education, scientific reproducibility, and other permitted non-commercial activities.
+
+Commercial use outside the permissions granted by this license requires prior written permission from the copyright holder(s).
+
+For commercial licensing enquiries, please contact the corresponding author or copyright holder.
+
+If you use this software in your research, please cite the associated publication.
+
+See the [LICENSE](LICENSE) file for the full licensing terms.
 
 # Contact
 If you have any questions, suggestions or need assistance, please don't hesitate to contact us at mhabib@csu.edu.au, akabir@csu.edu.au.
